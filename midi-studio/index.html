@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MIDI Studio — Boris Rayskiy</title>
+  <meta name="description" content="Play a USB MIDI keyboard through your computer and see the notes and chords as you play. Download for Linux, Raspberry Pi, macOS, Windows and ChromeOS." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MIDI Studio" />
+  <meta property="og:description" content="Play a USB MIDI keyboard through your computer and see the notes and chords as you play." />
+  <meta property="og:url" content="https://www.rayskiy.com/midi-studio/" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎹</text></svg>" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <!-- ===== Header / Nav ===== -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="../" class="brand">BR</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="../#about">About</a></li>
+        <li><a href="../#experience">Experience</a></li>
+        <li><a href="../#apps">Apps</a></li>
+        <li><a href="../#opensource">Open Source</a></li>
+        <li><a href="../#contact">Contact</a></li>
+        <li><button class="theme-toggle" aria-label="Toggle color theme">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="section container app-page">
+    <h1>MIDI Studio</h1>
+    <p class="app-lead">
+      Plug in a USB MIDI keyboard, play it through your computer's speakers, and see the notes
+      and chords as you play. No keyboard? Click the on-screen piano.
+    </p>
+    <img class="app-shot" src="screenshot.webp" width="1600" height="814"
+         alt="MIDI Studio showing a G major 7 chord on the staff and the on-screen piano, with the sound controls between them" />
+    <ul class="app-features">
+      <li>Names chords live and writes the notes on a grand staff</li>
+      <li>Layers two instruments and plays drum pads separately</li>
+      <li>Adjusts reverb, chorus, brightness and more, on screen or from your controller's knobs</li>
+      <li>Records your playing and saves it as a MIDI file</li>
+      <li>Keeps time with a metronome and a count-in</li>
+    </ul>
+
+    <!-- To release a new version: publish the files on this repository's Releases page, then update the version in the links below. -->
+    <h2 id="download">Download version 1.0.0</h2>
+    <p class="app-muted">Free, and instrument sounds are included.</p>
+    <div class="downloads">
+      <section class="download">
+        <h3>Windows</h3>
+        <p>Windows 10 or 11. Run the installer. If SmartScreen warns about an unknown publisher, choose <em>More info</em>, then <em>Run anyway</em>.</p>
+        <ul><li><a href="https://github.com/brayskiy/rayskiy.com/releases/download/midi-studio-v1.0.0/MIDI-Studio-1.0.0-Windows-Setup.exe">Windows installer (.exe)</a></li></ul>
+      </section>
+      <section class="download">
+        <h3>macOS</h3>
+        <p>macOS 15 or later. Drag the app to Applications and open it. After the warning about an unidentified developer, go to System Settings → Privacy &amp; Security and choose <em>Open Anyway</em>.</p>
+        <ul>
+          <li><a href="https://github.com/brayskiy/rayskiy.com/releases/download/midi-studio-v1.0.0/MIDI-Studio-1.0.0-macOS-Apple-Silicon.dmg">Apple silicon, M1 or newer (.dmg)</a></li>
+          <li><a href="https://github.com/brayskiy/rayskiy.com/releases/download/midi-studio-v1.0.0/MIDI-Studio-1.0.0-macOS-Intel.dmg">Intel (.dmg)</a></li>
+        </ul>
+      </section>
+      <section class="download">
+        <h3>Ubuntu, Debian and Mint</h3>
+        <p>In the folder you downloaded to, run <code>sudo apt install ./midi-studio_1.0.0_amd64.deb</code></p>
+        <ul><li><a href="https://github.com/brayskiy/rayskiy.com/releases/download/midi-studio-v1.0.0/midi-studio_1.0.0_amd64.deb">PC, 64-bit (.deb)</a></li></ul>
+      </section>
+      <section class="download">
+        <h3>Raspberry Pi</h3>
+        <p>64-bit Raspberry Pi OS 12 or later. Run <code>sudo apt install ./midi-studio_1.0.0_arm64.deb</code></p>
+        <ul><li><a href="https://github.com/brayskiy/rayskiy.com/releases/download/midi-studio-v1.0.0/midi-studio_1.0.0_arm64.deb">Raspberry Pi, 64-bit (.deb)</a></li></ul>
+      </section>
+      <section class="download">
+        <h3>Other Linux</h3>
+        <p>Fedora, Arch and others. Make the file executable with <code>chmod +x</code>, then run it.</p>
+        <ul>
+          <li><a href="https://github.com/brayskiy/rayskiy.com/releases/download/midi-studio-v1.0.0/MIDI-Studio-1.0.0-x86_64.AppImage">PC, 64-bit (.AppImage)</a></li>
+          <li><a href="https://github.com/brayskiy/rayskiy.com/releases/download/midi-studio-v1.0.0/MIDI-Studio-1.0.0-aarch64.AppImage">ARM, 64-bit (.AppImage)</a></li>
+        </ul>
+      </section>
+      <section class="download">
+        <h3>ChromeOS</h3>
+        <p>Turn on the Linux environment, then install as on Debian. Depending on your ChromeOS version, USB keyboards may not reach Linux apps; the on-screen piano still works.</p>
+        <ul>
+          <li><a href="https://github.com/brayskiy/rayskiy.com/releases/download/midi-studio-v1.0.0/midi-studio_1.0.0_amd64.deb">Intel or AMD Chromebook (.deb)</a></li>
+          <li><a href="https://github.com/brayskiy/rayskiy.com/releases/download/midi-studio-v1.0.0/midi-studio_1.0.0_arm64.deb">ARM Chromebook (.deb)</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="section-footnote">
+      <a href="https://github.com/brayskiy/rayskiy.com/releases/download/midi-studio-v1.0.0/SHA256SUMS.txt">SHA-256 checksums</a>.
+      MIDI Studio uses Qt, FluidSynth and other open-source components; their licenses are included in the download.
+    </p>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <p class="footer-note">© <span id="year"></span> Boris Rayskiy · <a href="../#apps">More apps</a></p>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -6,6 +6,7 @@ Personal portfolio site — plain HTML/CSS/JS, hosted on GitHub Pages.
 - `index.html` — page structure and content
 - `styles.css` — styling (light/dark theme aware)
 - `script.js` — theme toggle, mobile nav
+- `midi-studio/` — MIDI Studio download page; the files themselves are on this repo's Releases page
 - `CNAME` — custom domain for GitHub Pages (`www.rayskiy.com`)
 
 ## Local preview
