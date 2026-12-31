@@ -60,7 +60,7 @@
       </section>
       <section class="download">
         <h3>macOS</h3>
-        <p>macOS 15 or later. Drag the app to Applications and open it. After the warning about an unidentified developer, go to System Settings → Privacy &amp; Security and choose <em>Open Anyway</em>.</p>
+        <p>macOS 15 or later. Drag the app to Applications. <strong>macOS blocks it the first time you open it</strong>: <a href="#mac">see how to allow it</a>.</p>
         <ul>
           <li><a href="https://github.com/brayskiy/rayskiy.com/releases/download/midi-studio-v1.0.0/MIDI-Studio-1.0.0-macOS-Apple-Silicon.dmg">Apple silicon, M1 or newer (.dmg)</a></li>
           <li><a href="https://github.com/brayskiy/rayskiy.com/releases/download/midi-studio-v1.0.0/MIDI-Studio-1.0.0-macOS-Intel.dmg">Intel (.dmg)</a></li>
@@ -93,6 +93,27 @@
         </ul>
       </section>
     </div>
+    <section class="callout" id="mac">
+      <h2>Opening it on a Mac for the first time</h2>
+      <p>
+        macOS will say <strong>“Apple could not verify ‘MIDI Studio’ is free of malware”</strong>.
+        It says this because the app isn't registered with Apple, not because it found a problem.
+        You only need to allow it once:
+      </p>
+      <ol>
+        <li>Open MIDI Studio from Applications. When the warning appears, click <strong>Done</strong>, not <em>Move to Trash</em>.</li>
+        <li>Open <strong>System Settings → Privacy &amp; Security</strong> and scroll down to <strong>Security</strong>.</li>
+        <li>Next to the message about MIDI Studio, click <strong>Open Anyway</strong>, then confirm with your password or Touch ID.</li>
+      </ol>
+      <details>
+        <summary>No Open Anyway button, or can't drag the app to Applications?</summary>
+        <p>If there is no button, paste this into Terminal. It removes the “downloaded from the internet” mark from this app only:</p>
+        <pre><code>xattr -dr com.apple.quarantine "/Applications/MIDI Studio.app"</code></pre>
+        <p>If dragging doesn't work, keep the downloaded disk image open and copy the app with Terminal:</p>
+        <pre><code>ditto "/Volumes/MIDI Studio/MIDI Studio.app" "/Applications/MIDI Studio.app"</code></pre>
+      </details>
+    </section>
+
     <p class="section-footnote">
       <a href="https://github.com/brayskiy/rayskiy.com/releases/download/midi-studio-v1.0.0/SHA256SUMS.txt">SHA-256 checksums</a>.
       MIDI Studio uses Qt, FluidSynth and other open-source components; their licenses are included in the download.
